@@ -1,0 +1,7 @@
+INFO: Application started
+INFO: User logged in
+ERROR: Database connection failed
+INFO: Request processed
+ERROR: API timeout
+WARNING: Memory usage high
+ERROR: Authentication failed
